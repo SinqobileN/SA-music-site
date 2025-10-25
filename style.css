@@ -1,0 +1,39 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #171616;
+  color: #e3e3e3;
+  background-image: url('index.png');
+  background-attachment: fixed;
+  background-size: cover;
+ 
+}
+header {
+  background: #d6c673;
+  color: rgb(167, 7, 28);
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  margin: 0 10px;
+  color: #efea50;
+  text-decoration: none;
+}
+.intro, section {
+  padding: 20px;
+}
+h2 {
+  color: #cfc848;
+}
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+@media (max-width: 600px) {
+  nav {
+    display: block;
+    margin-top: 10px;
+  }
+}
